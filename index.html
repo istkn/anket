@@ -11,12 +11,18 @@
   var LINK_B = "https://forms.gle/wPTsbPcf9voNJ7Dv6";
 
   // A returning visitor keeps the same form (so a refresh doesn't re-roll)
+  // Add ?test to the link to get a fresh coin flip every time (for testing only)
+  var testMode = location.search.indexOf("test") !== -1;
   var key = "anket_liste";
   var choice = null;
-  try { choice = localStorage.getItem(key); } catch (e) {}
+  if (!testMode) {
+    try { choice = localStorage.getItem(key); } catch (e) {}
+  }
   if (choice !== "A" && choice !== "B") {
     choice = Math.random() < 0.5 ? "A" : "B";
-    try { localStorage.setItem(key, choice); } catch (e) {}
+    if (!testMode) {
+      try { localStorage.setItem(key, choice); } catch (e) {}
+    }
   }
   location.replace(choice === "A" ? LINK_A : LINK_B);
 </script>
