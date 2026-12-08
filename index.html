@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Yönlendiriliyor…</title>
+<script>
+  // Put your two Google Forms links here
+  var LINK_A = "https://forms.gle/PvF7rMA2BfgwJt2PA";
+  var LINK_B = "https://forms.gle/wPTsbPcf9voNJ7Dv6";
+
+  // A returning visitor keeps the same form (so a refresh doesn't re-roll)
+  var key = "anket_liste";
+  var choice = null;
+  try { choice = localStorage.getItem(key); } catch (e) {}
+  if (choice !== "A" && choice !== "B") {
+    choice = Math.random() < 0.5 ? "A" : "B";
+    try { localStorage.setItem(key, choice); } catch (e) {}
+  }
+  location.replace(choice === "A" ? LINK_A : LINK_B);
+</script>
+<style>
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#1B2366;color:#fff;
+       display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center}
+</style>
+</head>
+<body>
+  <p>Ankete yönlendiriliyorsunuz…</p>
+</body>
+</html>
