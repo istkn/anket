@@ -19,7 +19,7 @@
   var choice;
   if (last === "A") choice = "B";
   else if (last === "B") choice = "A";
-  else choice = Math.random() < 0.33 ? "A" : "B";
+  else choice = Math.random() < 0.5 ? "A" : "B";
   if (!testMode) {
     try { localStorage.setItem(key, choice); } catch (e) {}
   }
