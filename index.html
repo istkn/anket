@@ -4,33 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Yönlendiriliyor…</title>
-<script>
-  // Put your two Google Forms links here
-  var LINK_A = "https://docs.google.com/forms/d/e/1FAIpQLSeU_MNs6nC8pCl6thXTuf33Ab8v6O58EU7H4OUcQriJN0COWQ/viewform";
-  var LINK_B = "https://docs.google.com/forms/d/e/1FAIpQLSeU_MNs6nC8pCl6thXTuf33Ab8v6O58EU7H4OUcQriJN0COWQ/viewform";
-
- var testMode = location.search.indexOf("test") !== -1;
-  var key = "anket_son_liste";
-  var last = null;
-  if (!testMode) {
-    try { last = localStorage.getItem(key); } catch (e) {}
-  }
-  var choice;
-  if (last === "A") choice = "B";
-  else if (last === "B") choice = "A";
-  else choice = Math.random() < 0.5 ? "A" : "B";
-  if (!testMode) {
-    try { localStorage.setItem(key, choice); } catch (e) {}
-  }
-  location.replace(choice === "A" ? LINK_A : LINK_B);
-</script>
+<title>Çalışmamız tamamlandı · Teşekkürler!</title>
+<meta property="og:title" content="Çalışmamız tamamlandı, teşekkürler!">
+<meta property="og:description" content="Bu araştırma için veri toplama sona erdi. İlginiz ve paylaşımlarınız için teşekkür ederiz.">
+<meta property="og:image" content="https://istkn.github.io/anket/kapak.png">
 <style>
-  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#C8102E;color:#fff;
-       display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center}
+  body{margin:0;min-height:100vh;background:#2B2D30;color:#fff;
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+       display:flex;align-items:center;justify-content:center;padding:32px 22px;box-sizing:border-box}
+  .w{max-width:440px;text-align:center}
+  h1{font-size:30px;line-height:1.2;margin:0 0 14px}
+  p{font-size:17px;line-height:1.6;color:#D9DADC;margin:0 0 12px}
+  .foot{font-size:14px;color:#B9BBBF;margin-top:24px}
+  .foot a{color:#fff}
 </style>
 </head>
 <body>
-  <p>Çalışmaya yönlendiriliyorsunuz…</p>
+<main class="w">
+  <h1>Çalışmamız tamamlandı, teşekkürler!</h1>
+  <p>Bu araştırma için veri toplama sona erdi.</p>
+  <p>İlginiz ve paylaşımlarınız için çok teşekkür ederiz.</p>
+  <div class="foot">Sorularınız için: <a href="mailto:isin.tekin@metu.edu.tr">isin.tekin@metu.edu.tr</a></div>
+</main>
 </body>
 </html>
